@@ -1,0 +1,90 @@
+.App {
+  text-align: center;
+}
+body {
+  background-color: #121212;
+  color: #f0f0f0;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+.Toastify__close-button {
+  color: white !important;
+}
+
+.Toastify__close-button > svg {
+  stroke: white !important;
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap');
+/*
+.newsletter-title {
+  font-family: 'Playfair Display', serif !important;
+  font-size: "40px";
+}
+
+.newsletter-subtext {
+  font-family: 'Playfair Display', impact;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+} */
+
+/* Enhanced hover effects for rotating cards */
+.MuiCard-root:hover .card-glow {
+  opacity: 1;
+}
+
+.MuiCard-root:hover .click-hint {
+  opacity: 1;
+  transform: translateX(-50%) translateY(-5px);
+}
+
+/* Pulse animation for attention */
+@keyframes subtlePulse {
+  0%, 100% { 
+    transform: scale(1); 
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  }
+  50% { 
+    transform: scale(1.02); 
+    box-shadow: 0 12px 30px rgba(102, 126, 234, 0.2);
+  }
+}
+
+/* Apply pulse animation to rotating cards */
+.rotating-card {
+  animation: subtlePulse 4s ease-in-out infinite;
+}
+
+/* Stagger the pulse animations */
+.rotating-card:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.rotating-card:nth-child(2) {
+  animation-delay: 1s;
+}
+
+.rotating-card:nth-child(3) {
+  animation-delay: 2s;
+}
+
+.rotating-card:nth-child(4) {
+  animation-delay: 3s;
+}
+
+/* Smooth transitions for all card elements */
+.MuiCard-root {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* Enhanced shadow on hover */
+.MuiCard-root:hover {
+  box-shadow: 0 20px 40px rgba(102, 126, 234, 0.25) !important;
+}
+
+
+
